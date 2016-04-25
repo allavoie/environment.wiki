@@ -1,8 +1,8 @@
-Bash cheat sheet
-Docker cheat sheet
-Git cheat sheet
-Network commands
-Toubleshooting dev env
-Coding standards
-Hosts in our environments
+* Bash cheat sheet
+* Docker cheat sheet
+* Git cheat sheet
+* Network commands
+* Toubleshooting dev env
+* Coding standards
+* Hosts in our environments
 
