@@ -2,4 +2,6 @@
 >show dbs	// Print a list of all databases on the server.
 >use <db>	// Switch current database to <db> . The mongo shell variable db is set to the current database.
 >show collections
+>db.<collection>.help()	// Show help on collection methods. 
+                        // The <collection> can be the name of an existing collection or a non-existing collection.
 ````
