@@ -9,7 +9,7 @@
    { "keyfield": "value" }, 
    { $addToSet: 
       { 
-         "myarrary": ["newitem"] 
+         "myarrary": { $each: [ "newitem" ] } 
       } 
    }
 );
