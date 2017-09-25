@@ -4,7 +4,8 @@
 >show collections
 >db.<collection>.help()	// Show help on collection methods. 
                         // The <collection> can be the name of an existing collection or a non-existing collection.
->db.<collection>.find();
+>db.<collection>.find({ "field": "value" });
+>db.<collection>.update( { "keyfield": "value" }, $addToSet: { "myarrary": ["newitem"]});
 >db.<collection>.insert({});
 
 
