@@ -14,6 +14,7 @@
    }
 );
 >db.<collection>.insert({});
+>db.getCollection('mycollection').find({date: { $gt: 1483250000 }}).count()
 
 
 ````
