@@ -5,4 +5,5 @@
 * Toubleshooting dev env
 * Coding standards
 * Hosts in our environments
+* `HTML cheat sheet`
 
