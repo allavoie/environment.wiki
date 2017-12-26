@@ -2,7 +2,8 @@ Basic page
 
 
 ***
-`<!DOCTYPE html>
+````html
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -13,6 +14,6 @@ Basic page
   <body>
     <!-- page content -->
   </body>
-</html>`
-
+</html>
+````
 ***
