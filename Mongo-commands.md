@@ -15,6 +15,6 @@
 );
 >db.<collection>.insert({});
 >db.getCollection('mycollection').find({date: { $gt: 1483250000 }}).count()
-
+>db.getCollection('mycollection').remove({updatedAt:{$gte: ISODate("2016-10-03T00:00:00.000Z") }});
 
 ````
