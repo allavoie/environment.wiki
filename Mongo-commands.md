@@ -18,3 +18,10 @@
 >db.getCollection('mycollection').remove({updatedAt:{$gte: ISODate("2016-10-03T00:00:00.000Z") }});
 
 ````
+
+where conditions can be
+````
+$gte, $lte, ...
+````
+
+
