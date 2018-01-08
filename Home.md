@@ -6,4 +6,5 @@
 * Coding standards
 * Hosts in our environments
 * `HTML cheat sheet`
+* Testing
 
