@@ -1,4 +1,5 @@
-`const assert = require('chai').assert;`
+````
+const assert = require('chai').assert;`
 `const sinon = require('sinon');`
 `const proxyquire = require('proxyquire').noCallThru();`
 
@@ -52,4 +53,4 @@
      `});`
    `});`
 `});`
-
+````
