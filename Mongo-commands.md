@@ -6,7 +6,7 @@
                         // The <collection> can be the name of an existing collection or a non-existing collection.
 >db.<collection>.find({ "field": "value" });
 >db.<collection>.update( 
-   { "keyfield": "value" }, 
+   { "keyfield1": "value", "keyfield2" : { "$gte" : 34 } }, 
    { $addToSet: 
       { 
          "myarrary": { $each: [ "newitem" ] } 
