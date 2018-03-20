@@ -43,6 +43,10 @@ export PATH="$PATH";
 mongod
 
 export PATH="/usr/local/opt/tomcat@7/bin:$PATH"
+
+Find the process using port 8081
+mac> lsof -i :8081
+
 ````
 
 
